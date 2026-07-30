@@ -1,0 +1,12 @@
+[
+  {
+    "id": "6fe6046b-8168-4655-ac23-ac5f22ad92b1",
+    "userId": "0f5fc980-bed2-4d05-8402-530a39b99a22",
+    "projectName": "test",
+    "product": "futures_paper",
+    "balanceUsdt": 10000,
+    "isActive": true,
+    "createdAt": "2026-06-28T17:24:48.996Z",
+    "updatedAt": "2026-06-28T17:39:12.911Z"
+  }
+]

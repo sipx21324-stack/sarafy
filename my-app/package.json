@@ -1,0 +1,41 @@
+{
+  "name": "my-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -H 0.0.0.0 -p ${PORT:-3007}",
+    "dev:turbo": "next dev -H 0.0.0.0 -p ${PORT:-3000}",
+    "build": "next build --webpack",
+    "start": "next start -H 0.0.0.0 -p ${PORT:-3000}",
+    "lint": "eslint",
+    "pm2:start": "pm2 start ecosystem.config.cjs",
+    "pm2:stop": "pm2 stop sarafy-dashboard sarafy-admin-panel bank-api market-data sarafy-demo-accounts",
+    "pm2:restart": "pm2 restart sarafy-dashboard sarafy-admin-panel bank-api market-data sarafy-demo-accounts",
+    "pm2:logs": "pm2 logs",
+    "pm2:delete": "pm2 delete sarafy-dev",
+    "pm2:status": "pm2 status"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "gsap": "^3.15.0",
+    "lenis": "^1.3.23",
+    "lucide-react": "^1.22.0",
+    "next": "16.2.6",
+    "next-intl": "^4.12.0",
+    "nextjs-toploader": "^3.9.17",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-toastify": "^11.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "pm2": "^6.0.14",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
